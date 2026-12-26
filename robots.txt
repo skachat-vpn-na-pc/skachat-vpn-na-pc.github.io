@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://skachat-vpn-na-pc.github.io/sitemap.xml
